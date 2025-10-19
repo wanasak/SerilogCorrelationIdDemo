@@ -1,0 +1,6 @@
+@SerilogCorrelationIdDemo_HostAddress = http://localhost:5094
+
+GET {{SerilogCorrelationIdDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
